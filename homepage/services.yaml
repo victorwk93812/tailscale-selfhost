@@ -51,3 +51,9 @@
         description: Continuous file synchronization
         siteMonitor: https://syncthing.ussuri-macaroni.ts.net
         # showStats: true
+    # Cockpit runs on the host, not in a container. The host's Tailscale serves it
+    # on port 8443; Cockpit itself listens on 127.0.0.1:9090 only.
+    - Cockpit:
+        icon: mdi-server-network
+        href: https://toybutter.ussuri-macaroni.ts.net:8443
+        description: Host web console for services, storage and containers
